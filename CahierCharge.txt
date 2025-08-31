@@ -1,0 +1,91 @@
+________________________________________
+Cahier des Charges – Plateforme de Vente, Achat et Lecture de Livres Numériques
+________________________________________
+1. Présentation Générale du Projet
+1.1 Objectif
+Créer une plateforme innovante et sécurisée permettant aux utilisateurs de vendre, acheter et lire des livres numériques en ligne, avec une expérience utilisateur fluide, moderne et adaptée aux applications web. L’objectif est d’offrir une alternative à des plateformes comme Wattpad ou Amazon Livres, tout en favorisant les auteurs indépendants et en garantissant une protection avancée des droits d’auteur.
+1.2 Public Cible
+•	Auteurs indépendants souhaitant publier et monétiser leurs œuvres.
+•	Lecteurs passionnés recherchant une bibliothèque diversifiée.
+•	Institutions éducatives pour un accès rapide à des ressources littéraires.
+1.3 Valeur Ajoutée
+•	Une librairie numérique complète avec recommandations personnalisées.
+•	Des mesures anti-piratage avancées pour protéger le contenu.
+•	Une interface moderne, responsive et ergonomique.
+•	Monétisation transparente pour les auteurs.
+________________________________________
+2. Fonctionnalités Clés
+2.1 Pour les Lecteurs
+•	Profil : Creation de compte /Connexion
+•	Creation de Compte : (Nom, Prenom, Email, Password).
+•	Connexion : (Email, Password).
+•	Recherche avancée avec filtres ( auteur ,genre, prix, popularité).
+•	Achat sécurisé via Orange Money et Mobile Money
+•	Lecture intégrée avec streaming de texte protégé (DRM ou watermarking).
+•	Système de notation et commentaires.
+•	Bibliothèque personnelle avec historique des achats.
+2.3 Pour les Administrateurs
+•	Connexion : (Email, Password).
+•	Connexion avec verification d’authentification : (Email, Password)
+•	Tableau de bord complet (statistiques ventes, trafic).
+•	Connexion à son compte avec les informations verifiées : (email et password).
+•	Gestion des utilisateurs et des rôles (lecteurs).
+•	Upload des livres numériques (PDF, ePub, MOBI) avec jaquette et métadonnées.
+•	Gestion des prix, promotions et statistiques de ventes.
+•	Suivi en temps réel des revenus générés.
+•	Modération du contenu (livres, avis, signalements).
+•	Rapports automatisés sur la performance de la plateforme.
+________________________________________
+3. Spécifications Techniques
+3.1 Stack Technique
+•	Front-end : React.js de type javascript(JSX)
+•	Back-end : Node.js avec Express.js
+•	Base de données : MongoDB Atlas pour l’enregistrement dans cloud
+•	CDN : Cloudflare ou AWS CloudFront pour optimisation des performances
+3.2 API
+•	REST API sécurisée pour la communication front-end/back-end.
+•	Intégration d’une API de paiement (Orange Money et Mobile Money).
+•	Webhooks pour synchronisation en temps réel des ventes.
+________________________________________
+4. Sécurité et Conformité
+4.1 Authentification
+•	JSON Web Tokens (JWT) avec refresh tokens pour des sessions sécurisées.
+•	Vérification multi-facteur (MFA) pour administrateurs.
+4.2 Protection des Données
+•	Hachage des mots de passe avec bcrypt.
+•	Validation stricte des entrées côté client et serveur (Joi, express-validator).
+4.3 Protocoles de Sécurité
+•	Utilisation systématique de HTTPS/TLS 1.3.
+•	Protection contre CSRF, XSS et injections via middleware dédiés.
+4.4 Gestion des Permissions
+•	Rôles : Lecteur,  Admin avec politiques d’accès RBAC (Role-Based Access Control).
+4.5 Conformité Légale
+•	Respect du RGPD (droit à l’oubli, consentement cookies).
+
+________________________________________
+5. Architecture Applicative
+Schéma :
+[ React.js de type(JSX) Front-End ] ⇆ [ API REST Node.js (Express) ] ⇆ [ MongoDB Atlas ]
+•	Front-end : UI/UX, rendu SSR/SPA, interactions utilisateurs.
+•	Back-end : logique métier, gestion des rôles, API sécurisée.
+•	Base de données : stockage des livres, utilisateurs, transactions.
+________________________________________
+7. UX / UI
+7.1 Design Responsive
+•	Compatible mobile, tablette et desktop.
+•	Progressive Web App (PWA) possible pour un usage hors-ligne.
+7.2 Accessibilité
+•	Respect des normes WCAG 2.1 (contraste, navigation clavier).
+7.3 Ergonomie
+•	Navigation fluide avec menu latéral ou onglets.
+•	Système de recommandations dynamiques (livres similaires).
+________________________________________
+11. Évolutivité et Améliorations Futures
+•	Intégration IA pour recommandations de lecture.
+•	Système d’abonnement premium (lectures illimitées).
+•	Support multi-langue avec traduction dynamique.
+•	Application mobile native (React Native).
+________________________________________
+Ce cahier des charges final fournit une base solide, structurée et prête pour une mise en œuvre professionnelle, en intégrant sécurité, performances et évolutivité dès la conception.
+________________________________________
+
